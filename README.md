@@ -205,22 +205,4 @@ server {
 
 ---
 
-## 🔄 Git Workflow Steps
 
-### Step 1: Adding the README File to Git
-```bash
-git add README.md
-git commit -m "docs: add comprehensive README with setup, docker, and production steps"
-git push origin main
-```
-
-### Step 2: Branch & Feature Workflow
-```bash
-git checkout -b feature/your-feature-name
-# Make code edits...
-git add .
-git commit -m "feat: implement your feature details"
-git push origin feature/your-feature-name
-```
-
----
